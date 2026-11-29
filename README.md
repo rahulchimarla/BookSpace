@@ -305,7 +305,7 @@ The following improvements are planned for future versions:
 **Project:** BookSpace – Online Bookstore Management Platform  
 **Developer:** Rahul  
 **Project Type:** Java Full Stack Web Application  
-**Academic Background:** B.Tech – Computer Science and Engineering
+**Academic Background:** B.Tech 
 
 ---
 
